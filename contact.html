@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8" /> 
+<title>Contact | Muppalla Sivamani</title> 
+<link rel="stylesheet" href="style.css" /> 
+</head> 
+<body> 
+<nav> 
+<a href="index.html">Home</a> 
+<a href="about.html">About</a> <a 
+href="contact.html">Contact</a> 
+</nav> 
+<main> 
+<h1>Contact Me</h1> 
+<form id="contactForm"> 
+<input type="text" placeholder="Enter your name" required /> 
+<input type="email" placeholder="Enter your email" required /> 
+<textarea placeholder="Your message..." required></textarea> 
+<button type="submit">Submit</button> 
+</form> 
+</main> 
+<script> 
+document.getElementById("contactForm") 
+.addEventListener("submit", function(e) { 
+e.preventDefault(); 
+alert("Form Submitted Successfully!"); 
+}); 
+</script> 
+</body> 
+</html>
